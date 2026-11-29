@@ -1,11 +1,11 @@
 {
-  "versao": "1.0.73",
-  "base": "https://salinha.live/desktop-rel/1.0.73",
+  "versao": "1.0.74",
+  "base": "https://salinha.live/desktop-rel/1.0.74",
   "pedacos": 5,
   "linux": {
     "appimage": 5,
     "deb": 5
   },
-  "notas": "Seguir o jogo: o app troca sozinho do cliente pra partida (LoL). Janela do jogo lisa pra quem assiste mesmo com a barra do Windows por cima. Placas que não abriam o modo de cor da captura.",
+  "notas": "Sobreposição da chamada e do Jogar no meu PC que não apareciam; seguir o jogo no LoL; janela do jogo lisa pra quem assiste.",
   "beta": true
 }
