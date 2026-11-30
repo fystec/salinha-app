@@ -1,11 +1,11 @@
 {
-  "versao": "1.0.74",
-  "base": "https://salinha.live/desktop-rel/1.0.74",
+  "versao": "1.0.75",
+  "base": "https://salinha.live/desktop-rel/1.0.75",
   "pedacos": 5,
   "linux": {
     "appimage": 5,
     "deb": 5
   },
-  "notas": "Sobreposição da chamada e do Jogar no meu PC que não apareciam; seguir o jogo no LoL; janela do jogo lisa pra quem assiste.",
+  "notas": "Sobreposição da chamada e do Jogar no meu PC aparecendo em qualquer instalação; seguir o jogo no LoL; janela do jogo lisa.",
   "beta": true
 }
