@@ -7,5 +7,6 @@
     "deb": 5
   },
   "notas": "Sobreposição da chamada e do Jogar no meu PC aparecendo em qualquer instalação; seguir o jogo no LoL; janela do jogo lisa.",
-  "beta": true
+  "beta": true,
+  "promover": "1.0.75"
 }
