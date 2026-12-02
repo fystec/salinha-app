@@ -1,11 +1,11 @@
 {
-  "versao": "1.0.76",
-  "base": "https://salinha.live/desktop-rel/1.0.76",
+  "versao": "1.0.77",
+  "base": "https://salinha.live/desktop-rel/1.0.77",
   "pedacos": 5,
   "linux": {
     "appimage": 5,
     "deb": 5
   },
-  "notas": "Transmitir o jogo sem travar quando há sobreposição de outro programa; tela em HDR com as cores certas; janela em outro monitor que não some da transmissão.",
+  "notas": "Jogar no meu PC mais seguro: só o seu computador aceita o controle. No Android, a idade pela Google Play.",
   "beta": true
 }
