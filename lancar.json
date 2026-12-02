@@ -1,11 +1,11 @@
 {
-  "versao": "1.0.77",
-  "base": "https://salinha.live/desktop-rel/1.0.77",
+  "versao": "1.0.78",
+  "base": "https://salinha.live/desktop-rel/1.0.78",
   "pedacos": 5,
   "linux": {
     "appimage": 5,
     "deb": 5
   },
-  "notas": "Jogar no meu PC mais seguro: só o seu computador aceita o controle. No Android, a idade pela Google Play.",
+  "notas": "Jogar no PC: a pergunta agora aparece na janela da Salinha, com o seu tema. No celular, a idade é conferida em segundo plano, sem a janela da Play.",
   "beta": true
 }
