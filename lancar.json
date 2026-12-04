@@ -7,5 +7,6 @@
     "deb": 5
   },
   "notas": "Jogar no PC: a pergunta agora aparece na janela da Salinha, com o seu tema. No celular, a idade é conferida em segundo plano, sem a janela da Play.",
-  "beta": true
+  "beta": true,
+  "promover": "1.0.78"
 }
